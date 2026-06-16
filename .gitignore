@@ -1,0 +1,15 @@
+# Local/editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Build/output
+dist/
+build/
+*.zip
+
+# Secrets
+.env
+.env.*
+!.env.example

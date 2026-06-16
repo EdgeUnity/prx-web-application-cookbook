@@ -1,0 +1,700 @@
+{
+  "name": "web-application-development-cookbook",
+  "version": "1.4.0-github-ready",
+  "updated_at": "2026-06-15T23:48:40.735690+00:00",
+  "recipe_count": 83,
+  "security_critical_true_count": 42,
+  "overengineering_risk_counts": {
+    "high": 46,
+    "low": 7,
+    "medium": 30
+  },
+  "load_order": [
+    "guidance/LOAD_ORDER.md",
+    "ROUTE_BY_TASK.md",
+    "recipes/<relevant>",
+    "guidance/BASELINE_CHECKS.md when applicable",
+    "checklists/<one-review-checklist> at review time",
+    "agent/MASTER_COOKBOOK_ROUTER.md for multi-step work only"
+  ],
+  "deployment": {
+    "recommended_model": "GitHub source of record; local pinned read-only install for agents",
+    "consumer_locator": ".agent/cookbook.toml",
+    "allow_remote_fetch_default": false,
+    "allow_script_execution_default": false,
+    "entrypoints": [
+      "START_HERE.md",
+      "ROUTE_BY_TASK.md",
+      "guidance/LOAD_ORDER.md",
+      "guidance/CONTEXT_ECONOMY.md",
+      "agent/COMMON_AGENT_RULES.md"
+    ]
+  },
+  "license": "LicenseRef-PRX-Collect-AI-Free-Use",
+  "recipes": [
+    {
+      "id": "adapter-for-external-services",
+      "title": "Adapter for External Services",
+      "category": "Architecture",
+      "path": "recipes/01-architecture/adapter-for-external-services.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "controller-service-repository",
+      "title": "Controller Service Repository",
+      "category": "Architecture",
+      "path": "recipes/01-architecture/controller-service-repository.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "modular-monolith-boundaries",
+      "title": "Modular Monolith Boundaries",
+      "category": "Architecture",
+      "path": "recipes/01-architecture/modular-monolith-boundaries.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "singleton-for-process-wide-resources",
+      "title": "Singleton for Process-Wide Resources",
+      "category": "Architecture",
+      "path": "recipes/01-architecture/singleton-for-process-wide-resources.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "small-monolith-layout",
+      "title": "Small Monolith Layout",
+      "category": "Architecture",
+      "path": "recipes/01-architecture/small-monolith-layout.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "feature-flag",
+      "title": "Feature Flag",
+      "category": "Configuration",
+      "path": "recipes/02-configuration/feature-flag.md",
+      "security_critical": false,
+      "risk": "low"
+    },
+    {
+      "id": "typed-environment-configuration",
+      "title": "Typed Environment Configuration",
+      "category": "Configuration",
+      "path": "recipes/02-configuration/typed-environment-configuration.md",
+      "security_critical": false,
+      "risk": "medium"
+    },
+    {
+      "id": "idempotency-keys",
+      "title": "Idempotency Keys",
+      "category": "API Design",
+      "path": "recipes/03-api-design/idempotency-keys.md",
+      "security_critical": false,
+      "risk": "medium"
+    },
+    {
+      "id": "pagination-filtering-and-sorting",
+      "title": "Pagination Filtering and Sorting",
+      "category": "API Design",
+      "path": "recipes/03-api-design/pagination-filtering-and-sorting.md",
+      "security_critical": false,
+      "risk": "low"
+    },
+    {
+      "id": "request-validation-and-error-responses",
+      "title": "Request Validation and Error Responses",
+      "category": "API Design",
+      "path": "recipes/03-api-design/request-validation-and-error-responses.md",
+      "security_critical": false,
+      "risk": "medium"
+    },
+    {
+      "id": "rest-endpoint-shape",
+      "title": "REST Endpoint Shape",
+      "category": "API Design",
+      "path": "recipes/03-api-design/rest-endpoint-shape.md",
+      "security_critical": false,
+      "risk": "low"
+    },
+    {
+      "id": "database-migration",
+      "title": "Database Migration",
+      "category": "Data and Persistence",
+      "path": "recipes/04-data-persistence/database-migration.md",
+      "security_critical": false,
+      "risk": "medium"
+    },
+    {
+      "id": "repository-and-unit-of-work",
+      "title": "Repository and Unit of Work",
+      "category": "Data and Persistence",
+      "path": "recipes/04-data-persistence/repository-and-unit-of-work.md",
+      "security_critical": false,
+      "risk": "medium"
+    },
+    {
+      "id": "soft-delete-retention-and-hard-delete",
+      "title": "Soft Delete Retention and Hard Delete",
+      "category": "Data and Persistence",
+      "path": "recipes/04-data-persistence/soft-delete-retention-and-hard-delete.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "transaction-boundary",
+      "title": "Transaction Boundary",
+      "category": "Data and Persistence",
+      "path": "recipes/04-data-persistence/transaction-boundary.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "background-job",
+      "title": "Background Job",
+      "category": "Messaging and Async Work",
+      "path": "recipes/05-messaging-async/background-job.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "domain-event",
+      "title": "Domain Event",
+      "category": "Messaging and Async Work",
+      "path": "recipes/05-messaging-async/domain-event.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "inbox-and-idempotent-consumer",
+      "title": "Inbox and Idempotent Consumer",
+      "category": "Messaging and Async Work",
+      "path": "recipes/05-messaging-async/inbox-and-idempotent-consumer.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "retry-backoff-and-dead-letter-queue",
+      "title": "Retry Backoff and Dead Letter Queue",
+      "category": "Messaging and Async Work",
+      "path": "recipes/05-messaging-async/retry-backoff-and-dead-letter-queue.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "saga-with-compensating-actions",
+      "title": "Saga with Compensating Actions",
+      "category": "Messaging and Async Work",
+      "path": "recipes/05-messaging-async/saga-with-compensating-actions.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "transactional-outbox",
+      "title": "Transactional Outbox",
+      "category": "Messaging and Async Work",
+      "path": "recipes/05-messaging-async/transactional-outbox.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "account-recovery",
+      "title": "Account Recovery",
+      "category": "Identity and Authentication",
+      "path": "recipes/06-identity-authentication/account-recovery.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "email-password-login",
+      "title": "Email Password Login",
+      "category": "Identity and Authentication",
+      "path": "recipes/06-identity-authentication/email-password-login.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "mfa-enrollment-and-challenge",
+      "title": "MFA Enrollment and Challenge",
+      "category": "Identity and Authentication",
+      "path": "recipes/06-identity-authentication/mfa-enrollment-and-challenge.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "oidc-authorization-code-with-pkce",
+      "title": "OIDC Authorization Code with PKCE",
+      "category": "Identity and Authentication",
+      "path": "recipes/06-identity-authentication/oidc-authorization-code-with-pkce.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "passkeys-webauthn",
+      "title": "Passkeys WebAuthn",
+      "category": "Identity and Authentication",
+      "path": "recipes/06-identity-authentication/passkeys-webauthn.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "passwordless-magic-link",
+      "title": "Passwordless Magic Link",
+      "category": "Identity and Authentication",
+      "path": "recipes/06-identity-authentication/passwordless-magic-link.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "api-key-management",
+      "title": "API Key Management",
+      "category": "Passwords and Secrets",
+      "path": "recipes/07-passwords-secrets/api-key-management.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "password-hashing-and-policy",
+      "title": "Password Hashing and Policy",
+      "category": "Passwords and Secrets",
+      "path": "recipes/07-passwords-secrets/password-hashing-and-policy.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "password-reset",
+      "title": "Password Reset",
+      "category": "Passwords and Secrets",
+      "path": "recipes/07-passwords-secrets/password-reset.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "secret-manager-integration",
+      "title": "Secret Manager Integration",
+      "category": "Passwords and Secrets",
+      "path": "recipes/07-passwords-secrets/secret-manager-integration.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "secret-rotation",
+      "title": "Secret Rotation",
+      "category": "Passwords and Secrets",
+      "path": "recipes/07-passwords-secrets/secret-rotation.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "cookie-session",
+      "title": "Cookie Session",
+      "category": "Authorization and Sessions",
+      "path": "recipes/08-authorization-sessions/cookie-session.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "csrf-protection",
+      "title": "CSRF Protection",
+      "category": "Authorization and Sessions",
+      "path": "recipes/08-authorization-sessions/csrf-protection.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "object-level-authorization",
+      "title": "Object-Level Authorization",
+      "category": "Authorization and Sessions",
+      "path": "recipes/08-authorization-sessions/object-level-authorization.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "rbac-and-permission-checks",
+      "title": "RBAC and Permission Checks",
+      "category": "Authorization and Sessions",
+      "path": "recipes/08-authorization-sessions/rbac-and-permission-checks.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "tenant-isolation",
+      "title": "Tenant Isolation",
+      "category": "Authorization and Sessions",
+      "path": "recipes/08-authorization-sessions/tenant-isolation.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "cors-and-security-headers",
+      "title": "CORS and Security Headers",
+      "category": "Web Security Basics",
+      "path": "recipes/09-web-security/cors-and-security-headers.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "file-upload-security",
+      "title": "File Upload Security",
+      "category": "Web Security Basics",
+      "path": "recipes/09-web-security/file-upload-security.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "input-validation-and-output-encoding",
+      "title": "Input Validation and Output Encoding",
+      "category": "Web Security Basics",
+      "path": "recipes/09-web-security/input-validation-and-output-encoding.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "rate-limiting-and-abuse-controls",
+      "title": "Rate Limiting and Abuse Controls",
+      "category": "Web Security Basics",
+      "path": "recipes/09-web-security/rate-limiting-and-abuse-controls.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "sql-injection-prevention",
+      "title": "SQL Injection Prevention",
+      "category": "Web Security Basics",
+      "path": "recipes/09-web-security/sql-injection-prevention.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "ssrf-and-safe-url-fetching",
+      "title": "SSRF and Safe URL Fetching",
+      "category": "Web Security Basics",
+      "path": "recipes/09-web-security/ssrf-and-safe-url-fetching.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "webhook-signature-verification",
+      "title": "Webhook Signature Verification",
+      "category": "Web Security Basics",
+      "path": "recipes/09-web-security/webhook-signature-verification.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "xss-and-content-security-policy",
+      "title": "XSS and Content Security Policy",
+      "category": "Web Security Basics",
+      "path": "recipes/09-web-security/xss-and-content-security-policy.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "backup-and-restore",
+      "title": "Backup and Restore",
+      "category": "Backups and Disaster Recovery",
+      "path": "recipes/10-backups-dr/backup-and-restore.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "point-in-time-recovery",
+      "title": "Point in Time Recovery",
+      "category": "Backups and Disaster Recovery",
+      "path": "recipes/10-backups-dr/point-in-time-recovery.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "tenant-level-restore",
+      "title": "Tenant Level Restore",
+      "category": "Backups and Disaster Recovery",
+      "path": "recipes/10-backups-dr/tenant-level-restore.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "audit-logging",
+      "title": "Audit Logging",
+      "category": "Observability",
+      "path": "recipes/11-observability/audit-logging.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "health-readiness-and-liveness-checks",
+      "title": "Health Readiness and Liveness Checks",
+      "category": "Observability",
+      "path": "recipes/11-observability/health-readiness-and-liveness-checks.md",
+      "security_critical": false,
+      "risk": "medium"
+    },
+    {
+      "id": "metrics-and-golden-signals",
+      "title": "Metrics and Golden Signals",
+      "category": "Observability",
+      "path": "recipes/11-observability/metrics-and-golden-signals.md",
+      "security_critical": false,
+      "risk": "low"
+    },
+    {
+      "id": "structured-logging-and-correlation-ids",
+      "title": "Structured Logging and Correlation IDs",
+      "category": "Observability",
+      "path": "recipes/11-observability/structured-logging-and-correlation-ids.md",
+      "security_critical": false,
+      "risk": "low"
+    },
+    {
+      "id": "blue-green-and-canary-deploy",
+      "title": "Blue Green and Canary Deploy",
+      "category": "Deployment and Release",
+      "path": "recipes/12-deployment-release/blue-green-and-canary-deploy.md",
+      "security_critical": false,
+      "risk": "medium"
+    },
+    {
+      "id": "database-compatible-deploy",
+      "title": "Database-Compatible Deploy",
+      "category": "Deployment and Release",
+      "path": "recipes/12-deployment-release/database-compatible-deploy.md",
+      "security_critical": false,
+      "risk": "medium"
+    },
+    {
+      "id": "release-checklist",
+      "title": "Release Checklist",
+      "category": "Deployment and Release",
+      "path": "recipes/12-deployment-release/release-checklist.md",
+      "security_critical": false,
+      "risk": "low"
+    },
+    {
+      "id": "bulkheads-and-backpressure",
+      "title": "Bulkheads and Backpressure",
+      "category": "Performance and Resilience",
+      "path": "recipes/13-performance-resilience/bulkheads-and-backpressure.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "cache-aside",
+      "title": "Cache Aside",
+      "category": "Performance and Resilience",
+      "path": "recipes/13-performance-resilience/cache-aside.md",
+      "security_critical": false,
+      "risk": "medium"
+    },
+    {
+      "id": "timeouts-retries-and-circuit-breakers",
+      "title": "Timeouts Retries and Circuit Breakers",
+      "category": "Performance and Resilience",
+      "path": "recipes/13-performance-resilience/timeouts-retries-and-circuit-breakers.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "external-api-client",
+      "title": "External API Client",
+      "category": "External Integrations and Webhooks",
+      "path": "recipes/14-integrations-webhooks/external-api-client.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "transactional-email",
+      "title": "Transactional Email",
+      "category": "External Integrations and Webhooks",
+      "path": "recipes/14-integrations-webhooks/transactional-email.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "webhook-sender",
+      "title": "Webhook Sender",
+      "category": "External Integrations and Webhooks",
+      "path": "recipes/14-integrations-webhooks/webhook-sender.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "direct-to-object-storage-upload",
+      "title": "Direct to Object Storage Upload",
+      "category": "Files and Media",
+      "path": "recipes/15-files-media/direct-to-object-storage-upload.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "signed-url-private-download",
+      "title": "Signed URL Private Download",
+      "category": "Files and Media",
+      "path": "recipes/15-files-media/signed-url-private-download.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "admin-impersonation",
+      "title": "Admin Impersonation",
+      "category": "Admin Support and Internal Tools",
+      "path": "recipes/16-admin-multitenancy-privacy/admin-impersonation.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "break-glass-access",
+      "title": "Break Glass Access",
+      "category": "Admin Support and Internal Tools",
+      "path": "recipes/16-admin-multitenancy-privacy/break-glass-access.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "data-classification",
+      "title": "Data Classification",
+      "category": "Privacy and Data Governance",
+      "path": "recipes/16-admin-multitenancy-privacy/data-classification.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "user-data-export-and-deletion",
+      "title": "User Data Export and Deletion",
+      "category": "Privacy and Data Governance",
+      "path": "recipes/16-admin-multitenancy-privacy/user-data-export-and-deletion.md",
+      "security_critical": true,
+      "risk": "medium"
+    },
+    {
+      "id": "ci-cd-hardening",
+      "title": "CI CD Hardening",
+      "category": "Supply Chain and Dependencies",
+      "path": "recipes/17-supply-chain/ci-cd-hardening.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "dependency-update-workflow",
+      "title": "Dependency Update Workflow",
+      "category": "Supply Chain and Dependencies",
+      "path": "recipes/17-supply-chain/dependency-update-workflow.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "sbom-provenance-and-build-integrity",
+      "title": "SBOM Provenance and Build Integrity",
+      "category": "Supply Chain and Dependencies",
+      "path": "recipes/17-supply-chain/sbom-provenance-and-build-integrity.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "authorization-test-matrix",
+      "title": "Authorization Test Matrix",
+      "category": "Testing Patterns",
+      "path": "recipes/18-testing/authorization-test-matrix.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "backup-restore-test",
+      "title": "Backup Restore Test",
+      "category": "Testing Patterns",
+      "path": "recipes/18-testing/backup-restore-test.md",
+      "security_critical": true,
+      "risk": "high"
+    },
+    {
+      "id": "idempotency-and-retry-test",
+      "title": "Idempotency and Retry Test",
+      "category": "Testing Patterns",
+      "path": "recipes/18-testing/idempotency-and-retry-test.md",
+      "security_critical": false,
+      "risk": "medium"
+    },
+    {
+      "id": "migration-test",
+      "title": "Migration Test",
+      "category": "Testing Patterns",
+      "path": "recipes/18-testing/migration-test.md",
+      "security_critical": false,
+      "risk": "medium"
+    },
+    {
+      "id": "form-validation-and-submission",
+      "title": "Form Validation and Submission",
+      "category": "Frontend Web Patterns",
+      "path": "recipes/19-frontend/form-validation-and-submission.md",
+      "security_critical": false,
+      "risk": "medium"
+    },
+    {
+      "id": "frontend-auth-guard",
+      "title": "Frontend Auth Guard",
+      "category": "Frontend Web Patterns",
+      "path": "recipes/19-frontend/frontend-auth-guard.md",
+      "security_critical": false,
+      "risk": "medium"
+    },
+    {
+      "id": "loading-empty-error-and-optimistic-states",
+      "title": "Loading Empty Error and Optimistic States",
+      "category": "Frontend Web Patterns",
+      "path": "recipes/19-frontend/loading-empty-error-and-optimistic-states.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "decimal-money-amounts",
+      "title": "Decimal Money Amounts",
+      "category": "Time Locale and Money",
+      "path": "recipes/20-time-locale-money/decimal-money-amounts.md",
+      "security_critical": false,
+      "risk": "medium"
+    },
+    {
+      "id": "utc-storage-and-user-timezones",
+      "title": "UTC Storage and User Timezones",
+      "category": "Time Locale and Money",
+      "path": "recipes/20-time-locale-money/utc-storage-and-user-timezones.md",
+      "security_critical": false,
+      "risk": "low"
+    },
+    {
+      "id": "command-and-query-handlers",
+      "title": "Command and Query Handlers",
+      "category": "Pattern Catalog",
+      "path": "recipes/21-pattern-catalog/command-and-query-handlers.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "cqrs-and-event-sourcing-caution",
+      "title": "CQRS and Event Sourcing Caution",
+      "category": "Pattern Catalog",
+      "path": "recipes/21-pattern-catalog/cqrs-and-event-sourcing-caution.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "factory-strategy-and-policy-object",
+      "title": "Factory Strategy and Policy Object",
+      "category": "Pattern Catalog",
+      "path": "recipes/21-pattern-catalog/factory-strategy-and-policy-object.md",
+      "security_critical": false,
+      "risk": "high"
+    },
+    {
+      "id": "state-machine",
+      "title": "State Machine",
+      "category": "Pattern Catalog",
+      "path": "recipes/21-pattern-catalog/state-machine.md",
+      "security_critical": false,
+      "risk": "high"
+    }
+  ]
+}

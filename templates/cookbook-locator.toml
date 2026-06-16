@@ -1,0 +1,33 @@
+# Copy to consumer repo as: .agent/cookbook.toml
+
+[cookbook]
+name = "web-application-cookbook"
+version = "1.4.0"
+base_dir = "~/agent-cookbooks/web-application-cookbook/current"
+source_repo = "git@github.com:YOUR_ORG/web-application-cookbook.git"
+source_ref = "v1.4.0"
+source_commit = "<full commit sha>"
+checksum_sha256 = "<release artifact sha256>"
+allow_remote_fetch = false
+allow_script_execution = false
+
+[entrypoints]
+start = "START_HERE.md"
+route_by_task = "ROUTE_BY_TASK.md"
+agent_router = "agent/MASTER_COOKBOOK_ROUTER.md"
+common_agent_rules = "agent/COMMON_AGENT_RULES.md"
+baseline_checks = "guidance/BASELINE_CHECKS.md"
+load_order = "guidance/LOAD_ORDER.md"
+context_economy = "guidance/CONTEXT_ECONOMY.md"
+
+[loading]
+default_policy = "route-first"
+max_recipe_files_per_task = 3
+max_checklist_files_per_task = 1
+prefer_task_router = true
+avoid_full_repo_load = true
+
+[trust]
+read_only = true
+requires_reviewed_release = true
+requires_checksum_match = true

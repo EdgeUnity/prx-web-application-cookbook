@@ -1,0 +1,21 @@
+{
+  "version": "1.4.0-github-ready",
+  "markdown_files": 113,
+  "total_files": 118,
+  "recipe_count": 83,
+  "missing_required_sections": [],
+  "internal_links_broken": [],
+  "word_count_markdown": 33841,
+  "security_critical_true_count": 42,
+  "overengineering_risk_counts": {
+    "high": 46,
+    "low": 7,
+    "medium": 30
+  },
+  "deployment_readme_present": true,
+  "deployment_doc_present": true,
+  "locator_template_present": true,
+  "consumer_agents_snippet_present": true,
+  "context_economy_doc_present": true,
+  "repeated_baseline_lines_in_recipes": 0
+}

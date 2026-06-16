@@ -1,0 +1,46 @@
+# Security-Critical Recipes
+
+Use this index when reviewing auth, authorization, secrets, privacy, backups, admin tools, web security, or supply chain changes.
+
+- [Soft Delete Retention and Hard Delete](../recipes/04-data-persistence/soft-delete-retention-and-hard-delete.md) — Data and Persistence
+- [Account Recovery](../recipes/06-identity-authentication/account-recovery.md) — Identity and Authentication
+- [Email Password Login](../recipes/06-identity-authentication/email-password-login.md) — Identity and Authentication
+- [MFA Enrollment and Challenge](../recipes/06-identity-authentication/mfa-enrollment-and-challenge.md) — Identity and Authentication
+- [OIDC Authorization Code with PKCE](../recipes/06-identity-authentication/oidc-authorization-code-with-pkce.md) — Identity and Authentication
+- [Passkeys WebAuthn](../recipes/06-identity-authentication/passkeys-webauthn.md) — Identity and Authentication
+- [Passwordless Magic Link](../recipes/06-identity-authentication/passwordless-magic-link.md) — Identity and Authentication
+- [API Key Management](../recipes/07-passwords-secrets/api-key-management.md) — Passwords and Secrets
+- [Password Hashing and Policy](../recipes/07-passwords-secrets/password-hashing-and-policy.md) — Passwords and Secrets
+- [Password Reset](../recipes/07-passwords-secrets/password-reset.md) — Passwords and Secrets
+- [Secret Manager Integration](../recipes/07-passwords-secrets/secret-manager-integration.md) — Passwords and Secrets
+- [Secret Rotation](../recipes/07-passwords-secrets/secret-rotation.md) — Passwords and Secrets
+- [Cookie Session](../recipes/08-authorization-sessions/cookie-session.md) — Authorization and Sessions
+- [CSRF Protection](../recipes/08-authorization-sessions/csrf-protection.md) — Authorization and Sessions
+- [Object-Level Authorization](../recipes/08-authorization-sessions/object-level-authorization.md) — Authorization and Sessions
+- [RBAC and Permission Checks](../recipes/08-authorization-sessions/rbac-and-permission-checks.md) — Authorization and Sessions
+- [Tenant Isolation](../recipes/08-authorization-sessions/tenant-isolation.md) — Authorization and Sessions
+- [CORS and Security Headers](../recipes/09-web-security/cors-and-security-headers.md) — Web Security Basics
+- [File Upload Security](../recipes/09-web-security/file-upload-security.md) — Web Security Basics
+- [Input Validation and Output Encoding](../recipes/09-web-security/input-validation-and-output-encoding.md) — Web Security Basics
+- [Rate Limiting and Abuse Controls](../recipes/09-web-security/rate-limiting-and-abuse-controls.md) — Web Security Basics
+- [SQL Injection Prevention](../recipes/09-web-security/sql-injection-prevention.md) — Web Security Basics
+- [SSRF and Safe URL Fetching](../recipes/09-web-security/ssrf-and-safe-url-fetching.md) — Web Security Basics
+- [Webhook Signature Verification](../recipes/09-web-security/webhook-signature-verification.md) — Web Security Basics
+- [XSS and Content Security Policy](../recipes/09-web-security/xss-and-content-security-policy.md) — Web Security Basics
+- [Backup and Restore](../recipes/10-backups-dr/backup-and-restore.md) — Backups and Disaster Recovery
+- [Point in Time Recovery](../recipes/10-backups-dr/point-in-time-recovery.md) — Backups and Disaster Recovery
+- [Tenant Level Restore](../recipes/10-backups-dr/tenant-level-restore.md) — Backups and Disaster Recovery
+- [Audit Logging](../recipes/11-observability/audit-logging.md) — Observability
+- [Transactional Email](../recipes/14-integrations-webhooks/transactional-email.md) — External Integrations and Webhooks
+- [Webhook Sender](../recipes/14-integrations-webhooks/webhook-sender.md) — External Integrations and Webhooks
+- [Direct to Object Storage Upload](../recipes/15-files-media/direct-to-object-storage-upload.md) — Files and Media
+- [Signed URL Private Download](../recipes/15-files-media/signed-url-private-download.md) — Files and Media
+- [Admin Impersonation](../recipes/16-admin-multitenancy-privacy/admin-impersonation.md) — Admin Support and Internal Tools
+- [Break Glass Access](../recipes/16-admin-multitenancy-privacy/break-glass-access.md) — Admin Support and Internal Tools
+- [Data Classification](../recipes/16-admin-multitenancy-privacy/data-classification.md) — Privacy and Data Governance
+- [User Data Export and Deletion](../recipes/16-admin-multitenancy-privacy/user-data-export-and-deletion.md) — Privacy and Data Governance
+- [CI CD Hardening](../recipes/17-supply-chain/ci-cd-hardening.md) — Supply Chain and Dependencies
+- [Dependency Update Workflow](../recipes/17-supply-chain/dependency-update-workflow.md) — Supply Chain and Dependencies
+- [SBOM Provenance and Build Integrity](../recipes/17-supply-chain/sbom-provenance-and-build-integrity.md) — Supply Chain and Dependencies
+- [Authorization Test Matrix](../recipes/18-testing/authorization-test-matrix.md) — Testing Patterns
+- [Backup Restore Test](../recipes/18-testing/backup-restore-test.md) — Testing Patterns
